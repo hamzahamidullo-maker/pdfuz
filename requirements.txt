@@ -1,0 +1,5 @@
+python-telegram-bot==20.7
+fpdf2==2.7.8
+pillow==10.2.0
+python-docx==1.1.0
+openpyxl==3.1.2
